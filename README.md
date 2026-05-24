@@ -4,16 +4,18 @@
 
 ## Autor
 
-Imię i nazwisko: ........................................
-Klasa / grupa: ..........................................
+Imię i nazwisko: Jędrzej Pisarek
+Klasa / grupa: 4 TP
 
 ## Cel projektu
 
-Napisz własnymi słowami, po co powstał projekt i czego uczysz się podczas pracy z Git oraz GitHub.
+Projekt powstał jako ćwiczenie z Git i GitHub. Jego celem jest pokazanie
+umiejętności pracy z lokalnym repozytorium, commitami, branchami, scalaniem
+i zdalnym repozytorium.
 
 ## Opis projektu
 
-Mini projekt jest prostą stroną/notesem o nauce Gita. Zawiera pliki HTML, CSS, JS, dokumentację w katalogu `docs` oraz przykładowe dane w katalogu `data`.
+Mini projekt jest prostą stroną/notesem o nauce Gita. Zawiera pliki HTML, CSS, JS, dokumentację w katalogu `docs` oraz przykładowe dane w katalogu `data`. 
 
 ## Jak uruchomić projekt
 
