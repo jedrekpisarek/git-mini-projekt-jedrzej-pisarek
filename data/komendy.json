@@ -1,0 +1,9 @@
+[
+  { "komenda": "git init", "opis": "utworzenie lokalnego repozytorium" },
+  { "komenda": "git add .", "opis": "dodanie zmian do staging area" },
+  { "komenda": "git commit -m", "opis": "zapisanie zmian w historii" },
+  { "komenda": "git switch -c", "opis": "utworzenie nowego brancha" },
+  { "komenda": "git push -u origin", "opis": "pierwsze wysłanie brancha na GitHub" },
+  { "komenda": "git log --oneline", "opis": "podgląd historii commitów w skróconej formie" },
+  { "komenda": "git status", "opis": "sprawdzenie stanu plików w repozytorium" }
+]
