@@ -1,7 +1,5 @@
 # Mini projekt Git i GitHub
 
-> To jest plik startowy. Uczeń ma przerobić go na własny, czytelny README. Nie zostawiaj samych pustych pól.
-
 ## Autor
 
 Imię i nazwisko: Jędrzej Pisarek
@@ -32,12 +30,20 @@ Mini projekt jest prostą stroną/notesem o nauce Gita. Zawiera pliki HTML, CSS,
 - `docs/` - krótka dokumentacja projektu.
 - `pliki-do-branchy/` - materiały pomocnicze do pracy na trzech branchach.
 
-## Wymagane branche
-
+## Branche robocze
 - `main`
-- `feature/opis-readme`
-- `feature/komendy-git`
-- `feature/interfejs-zadania`
+- `feature/opis-readme` — uzupełnienie README i dokumentacja autora
+- `feature/komendy-git` — lista komend Git i opis pracy z GitHub przez SSH
+- `feature/interfejs-zadania` — rozbudowa strony HTML o sekcję commitów i test ręczny
+
+## Najważniejsze komendy Git
+
+- `git init` — inicjalizacja repozytorium
+- `git add .` — dodanie plików do stage
+- `git commit -m "opis"` — zapis commita
+- `git switch -c NAZWA` — tworzenie nowego brancha
+- `git push -u origin NAZWA` — wypchnięcie brancha na GitHub
+- `git merge NAZWA` — scalenie brancha do main
 
 ## Historia pracy
 
@@ -45,4 +51,4 @@ W repozytorium ma być co najmniej 10 commitów. W tym miejscu opisz krótko, co
 
 ## Link do repozytorium
 
-Wklej link do publicznego repozytorium GitHub: ........................................
+Wklej link do publicznego repozytorium GitHub: https://github.com/jedrekpisarek/git-mini-projekt-jedrzej-pisarek
